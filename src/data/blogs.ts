@@ -3288,6 +3288,46 @@ export const blogPosts: BlogPost[] = [
       { question: "Are immediate implants more expensive?", answer: "Pricing depends on the overall plan; suitability is decided after assessment." },
       { question: "Do implants last a lifetime?", answer: "With good care, implants can last many years; the crown may need replacement over time. Reviewed by the dental team at Mukhija Dental and ENT Centre, Model Town, Sonipat, led by Dr. Bhupesh Mukhija (B.D.S., M.D.S., Endodontist) and Dr. Shikha Mukhija (B.D.S., M.D.S., Periodontist & Implantologist). This article is for general information and is not a substitute for a dental examination or professional advice." },
     ],
+  },
+  {
+    slug: "how-often-to-get-teeth-cleaned",
+    title: "How Often Should You Get Your Teeth Cleaned?",
+    description: "How often do you need professional teeth cleaning and scaling? Learn what happens during cleaning, whether scaling damages teeth, benefits, and who needs more frequent visits.",
+    metaTitle: "How Often Should You Get Your Teeth Cleaned? Scaling Explained",
+    metaDescription: "How often do you need professional teeth cleaning and scaling? Learn what happens during cleaning, whether scaling damages teeth, benefits, and who needs more frequent visits.",
+    date: "2026-12-19",
+    image: "/images/blog/how-often-to-get-teeth-cleaned.webp",
+    imageAlt: "Dental hygienist performing a professional teeth cleaning",
+    html: `
+<p>Quick answer: Most people benefit from a professional dental check-up and cleaning about every six months. People with gum disease, diabetes, braces, implants, smokers or those who build tartar quickly may need cleanings more often, as advised by their dentist. Professional scaling removes hardened tartar that brushing can’t, and when done correctly it does not damage tooth enamel.</p>
+<p>Even with good brushing, plaque hardens into tartar in areas that are hard to reach. Regular professional cleaning keeps your gums healthy and helps prevent cavities, bad breath and gum disease.</p>
+<h2>What happens during teeth cleaning?</h2>
+<ul><li>Examination of teeth and gums</li><li>Scaling: removing plaque and tartar, often using an ultrasonic scaler</li><li>Polishing: smoothing tooth surfaces and removing stains</li><li>Advice on brushing, flossing and diet</li></ul></ul>
+<h2>Does scaling damage teeth?</h2>
+<p>This is a common myth. Professional scaling removes deposits, not enamel. After scaling, some people notice gaps or sensitivity where tartar used to be; this usually settles as gums heal.</p>
+<h2>Recommended cleaning frequency</h2>
+<table><thead><tr><th>Patient</th><th>Typical frequency (dentist will advise)</th></tr></thead><tbody><tr><td>Healthy teeth and gums</td><td>Every 6 months</td></tr><tr><td>Gum disease history</td><td>More often, e.g. every 3–4 months</td></tr><tr><td>Smokers</td><td>More often</td></tr><tr><td>Diabetes</td><td>More often</td></tr><tr><td>Braces or aligners</td><td>Regular checks during treatment</td></tr><tr><td>Dental implants</td><td>Regular maintenance cleanings</td></tr></tbody></table>
+<h2>Signs you need a cleaning now</h2>
+<ul><li>Bleeding gums; see bleeding gums: causes and treatment</li><li>Visible yellow or brown tartar near the gumline</li><li>Persistent bad breath</li><li>Stains from tea, coffee or tobacco</li></ul></ul>
+<h2>Cleaning vs whitening</h2>
+<p>Cleaning removes surface stains and tartar; whitening lightens the natural tooth colour. Many patients have a cleaning before whitening for best results. See cosmetic dentistry.</p>
+<h2>Benefits of regular cleaning</h2>
+<ul><li>Healthier gums and fresher breath</li><li>Early detection of cavities, gum disease and oral cancer</li><li>Fewer expensive treatments later</li><li>Brighter smile</li></ul></ul>
+<h2>Kids need cleanings too</h2>
+<p>Children benefit from regular check-ups and cleanings. Read your child’s first dental visit.</p>
+<h2>Teeth cleaning at Mukhija Dental Clinic, Sonipat</h2>
+<p>We offer professional scaling, polishing and ultrasonic teeth cleaning in Model Town, Sonipat, with gentle care for patients of all ages. See teeth cleaning and our testimonials.</p>
+<p>Due for a cleaning? Book your scaling and check-up today.</p>
+<p>Book an Appointment · Call 72067 22618 · Email info@mukhijadentalclinic.com</p>
+<p>Related reading: Bleeding Gums · Wisdom Tooth Removal</p>
+`,
+    faqs: [
+      { question: "How often should I get my teeth cleaned?", answer: "Usually about every six months, or more often if your dentist advises." },
+      { question: "Does scaling damage enamel?", answer: "No. Professional scaling removes deposits, not enamel." },
+      { question: "Is teeth cleaning painful?", answer: "Most people feel little discomfort; sensitive areas can be managed." },
+      { question: "Why do my teeth feel sensitive after scaling?", answer: "Areas previously covered by tartar may feel sensitive briefly; it usually settles." },
+      { question: "Can cleaning remove stains?", answer: "It removes many surface stains. Deeper discolouration may need whitening. Reviewed by the dental team at Mukhija Dental and ENT Centre, Model Town, Sonipat, led by Dr. Bhupesh Mukhija (B.D.S., M.D.S., Endodontist) and Dr. Shikha Mukhija (B.D.S., M.D.S., Periodontist & Implantologist). This article is for general information and is not a substitute for a dental examination or professional advice." },
+    ],
   },];
 
 export function getBlogBySlug(slug: string): BlogPost | undefined {

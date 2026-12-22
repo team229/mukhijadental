@@ -4,7 +4,7 @@ import react from '@astrojs/react';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
-  site: 'https://mukhijadentalclinic.com',
+  site: 'https://www.mukhijadentalclinic.com',
   integrations: [react()],
   server: {
     host: true,

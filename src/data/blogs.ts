@@ -3075,7 +3075,220 @@ export const blogPosts: BlogPost[] = [
       { question: "What happens if I skip a check-up?", answer: "Often nothing visible. That's the problem with guessing. A small cavity may stay small for a year, or reach the nerve. Gum disease can progress without pain. Skipping one check-up is not a disaster; skipping five years turns a filling into a bigger conversation." },
     ],
   },
-];
+  {
+    slug: "single-sitting-root-canal-treatment",
+    title: "Single Sitting Root Canal Treatment: What Patients Should Know",
+    description: "What is single sitting root canal treatment, who is it suitable for, is it painful, and how does it compare with multi-visit RCT? An endodontist’s guide for patients in Sonipat.",
+    metaTitle: "Single Sitting Root Canal Treatment: Is It Safe?",
+    metaDescription: "What is single sitting root canal treatment, who is it suitable for, is it painful, and how does it compare with multi-visit RCT? An endodontist’s guide for patients in Sonipat.",
+    date: "2026-12-01",
+    image: "/images/blog/single-sitting-root-canal-treatment.webp",
+    imageAlt: "Dentist performing a single sitting root canal treatment on a patient under local anaesthesia",
+    html: `
+<p>Quick answer: Single sitting root canal treatment (RCT) cleans, shapes, disinfects and seals the infected tooth’s root canals in one appointment instead of several. With modern rotary instruments, apex locators and digital X-rays, it is safe and effective for many cases. It is not suitable for every tooth: severe infection, swelling or complex root anatomy may need more than one visit. The procedure is done under local anaesthesia, so most patients feel little discomfort.</p>
+<p>A toothache that keeps you awake at night or pain when you bite down can be a sign that the nerve inside your tooth is infected. Root canal treatment saves the natural tooth instead of extracting it. Many patients now ask for single sitting RCT to save time. Here’s what you need to know.</p>
+<h2>What is a root canal treatment?</h2>
+<p>Inside each tooth is soft tissue called the pulp, containing nerves and blood vessels. When deep decay, a crack or trauma infects the pulp, it can cause pain and abscesses. During RCT, the dentist:</p>
+<ul><li>Numbs the tooth with local anaesthesia</li><li>Removes the infected pulp</li><li>Cleans, shapes and disinfects the root canals</li><li>Fills and seals the canals</li><li>Restores the tooth, usually with a crown</li></ul></ul>
+<h2>Single sitting vs multiple sitting RCT</h2>
+<table><thead><tr><th>Factor</th><th>Single sitting</th><th>Multiple sittings</th></tr></thead><tbody><tr><td>Number of visits</td><td>One (plus crown later)</td><td>Two or more</td></tr><tr><td>Best for</td><td>Many routine cases, vital teeth</td><td>Severe infection, swelling, complex anatomy</td></tr><tr><td>Time off work</td><td>Less</td><td>More</td></tr><tr><td>Comfort</td><td>Done under anaesthesia</td><td>Done under anaesthesia</td></tr></tbody></table>
+<p>Your endodontist decides which approach is right after examining the tooth and X-rays.</p>
+<h2>Is root canal treatment painful?</h2>
+<p>Modern RCT is done under local anaesthesia, and most patients say it feels similar to getting a filling. Some tenderness for a few days afterwards is normal and is usually managed with medicines your dentist advises. Read more about our painless dental treatment.</p>
+<h2>Signs you may need a root canal</h2>
+<ul><li>Severe or lingering toothache</li><li>Sensitivity to hot or cold that lasts</li><li>Pain when chewing or biting</li><li>Swelling or a pimple-like bump on the gums</li><li>Darkening of a tooth</li></ul></ul>
+<h2>Why a crown after root canal?</h2>
+<p>A root canal treated tooth, especially a back tooth, can become brittle. A crown protects it from fracturing. See crowns and bridges.</p>
+<h2>Root canal vs extraction</h2>
+<p>Saving your natural tooth is usually the best option. If a tooth is extracted, you’ll need to replace it with an implant, bridge or denture. Read dental implants vs bridges vs dentures.</p>
+<h2>Aftercare tips</h2>
+<ul><li>Avoid chewing on the treated side until the final restoration.</li><li>Take medicines exactly as advised.</li><li>Keep brushing and flossing gently.</li><li>Return for your crown appointment on time.</li></ul></ul>
+<h2>Single sitting RCT at Mukhija Dental Clinic, Sonipat</h2>
+<p>Dr. Bhupesh Mukhija (B.D.S., M.D.S.) is an endodontist specialising in single sitting root canal treatment, crowns, bridges and full mouth rehabilitation. We use digital X-rays, OPG and modern root canal systems for precise care. See our root canal treatment page and technology.</p>
+<p>Toothache? Get it checked by an endodontist in Model Town, Sonipat.</p>
+<p>Book an Appointment · Call 72067 22618 · Email info@mukhijadentalclinic.com</p>
+<p>Related reading: Wisdom Tooth Removal · Dental Implant Cost Factors</p>
+`,
+    faqs: [
+      { question: "Is single sitting root canal safe?", answer: "Yes, for suitable cases, when performed by a trained dentist with modern equipment." },
+      { question: "Can every root canal be done in one sitting?", answer: "No. Severe infection, swelling or complex roots may need more visits." },
+      { question: "Does a root canal hurt?", answer: "It’s done under local anaesthesia; most patients feel little discomfort." },
+      { question: "Do I need a crown after a root canal?", answer: "Usually yes, especially for back teeth, to prevent fracture." },
+      { question: "How long does single sitting RCT take?", answer: "It varies by tooth, often around an hour or more. Reviewed by the dental team at Mukhija Dental and ENT Centre, Model Town, Sonipat, led by Dr. Bhupesh Mukhija (B.D.S., M.D.S., Endodontist) and Dr. Shikha Mukhija (B.D.S., M.D.S., Periodontist & Implantologist). This article is for general information and is not a substitute for a dental examination or professional advice." },
+    ],
+  },
+  {
+    slug: "dental-implants-vs-bridges-vs-dentures",
+    title: "Dental Implants vs Bridges vs Dentures: How to Replace Missing Teeth",
+    description: "Missing teeth? Compare dental implants, bridges and dentures on comfort, durability, bone health, treatment time and care to choose the right tooth replacement in Sonipat.",
+    metaTitle: "Dental Implants vs Bridges vs Dentures: Which Is Best for You?",
+    metaDescription: "Missing teeth? Compare dental implants, bridges and dentures on comfort, durability, bone health, treatment time and care to choose the right tooth replacement in Sonipat.",
+    date: "2026-12-05",
+    image: "/images/blog/dental-implants-vs-bridges-vs-dentures.webp",
+    imageAlt: "Comparison of dental implants, a dental bridge and dentures on a model",
+    html: `
+<p>Quick answer: Dental implants replace the tooth root with a titanium post and feel closest to natural teeth; they help preserve jawbone and don’t affect neighbouring teeth. Bridges use the teeth on either side to support a false tooth and are quicker but require trimming those teeth. Dentures are removable and suit people missing many or all teeth. The best choice depends on your bone health, gums, number of missing teeth, budget and preference.</p>
+<p>Missing teeth affect chewing, speech, confidence and even the shape of your face over time. Fortunately, there are several good options. Here’s how they compare.</p>
+<h2>The three main options</h2>
+<table><thead><tr><th>Factor</th><th>Dental implant</th><th>Bridge</th><th>Denture</th></tr></thead><tbody><tr><td>Fixed or removable</td><td>Fixed</td><td>Fixed</td><td>Removable (or implant-supported)</td></tr><tr><td>Affects nearby teeth</td><td>No</td><td>Yes, adjacent teeth are prepared</td><td>Partial dentures may use clasps</td></tr><tr><td>Jawbone preservation</td><td>Helps preserve bone</td><td>Doesn’t prevent bone loss</td><td>Doesn’t prevent bone loss</td></tr><tr><td>Feel and chewing</td><td>Closest to natural teeth</td><td>Good</td><td>Less stable</td></tr><tr><td>Treatment time</td><td>Longer (healing needed)</td><td>Shorter</td><td>Shorter</td></tr><tr><td>Longevity</td><td>Long-lasting with good care</td><td>Long-lasting with good care</td><td>May need relining or replacement</td></tr></tbody></table>
+<h2>Dental implants</h2>
+<p>An implant is a small titanium post placed in the jawbone. After healing, a crown is attached. Implants can replace one tooth, several teeth or support a full set of teeth.</p>
+<p>Good for: people with healthy gums and enough bone, who want a fixed, natural-feeling result.</p>
+<p>Options include two-stage implants and, in suitable cases, immediate function implants. See dental implants and read dental implant cost factors.</p>
+<h2>Dental bridges</h2>
+<p>A bridge places a false tooth between two crowns fitted on neighbouring teeth.</p>
+<p>Good for: replacing one or a few teeth when the neighbouring teeth already need crowns, or when implants aren’t suitable. See crowns and bridges.</p>
+<h2>Dentures</h2>
+<p>Dentures can be partial (replacing some teeth) or complete (all teeth in a jaw). Implant-supported dentures snap onto implants for much better stability.</p>
+<p>Good for: people missing many or all teeth, or who prefer a non-surgical option.</p>
+<h2>Healthy gums come first</h2>
+<p>Gum disease is a leading cause of tooth loss and affects implant success. Treating gums before replacement is essential. Read bleeding gums: causes and treatment.</p>
+<h2>Questions to ask your dentist</h2>
+<ul><li>Do I have enough bone for implants?</li><li>How long will treatment take?</li><li>How do I care for each option?</li><li>What happens if I wait?</li></ul></ul>
+<h2>Tooth replacement at Mukhija Dental Clinic, Sonipat</h2>
+<p>Dr. Shikha Mukhija (B.D.S., M.D.S.) is a periodontist and implantologist specialising in gum care, implants and smile makeovers, and Dr. Bhupesh Mukhija specialises in crowns, bridges and full mouth rehabilitation. We plan treatment with digital X-rays and OPG. Meet our team of specialists and see patient cases.</p>
+<p>Missing teeth? Book a consultation to find the best replacement option for you.</p>
+<p>Book an Appointment · Call 72067 22618 · Email info@mukhijadentalclinic.com</p>
+<p>Related reading: Dental Implant Cost Factors · Bleeding Gums</p>
+`,
+    faqs: [
+      { question: "Which is better, an implant or a bridge?", answer: "Implants don’t affect neighbouring teeth and help preserve bone; bridges are quicker. Your dentist will advise based on your mouth." },
+      { question: "Are dental implants painful?", answer: "They’re placed under local anaesthesia; most patients have mild discomfort afterwards." },
+      { question: "Can I get implants if I have dentures?", answer: "Often yes, and implant-supported dentures are much more stable." },
+      { question: "How long do dental implants last?", answer: "With good care and regular check-ups, implants can last many years." },
+      { question: "Who is not suitable for implants?", answer: "People with untreated gum disease, insufficient bone or certain medical conditions may need extra treatment or alternatives. Reviewed by the dental team at Mukhija Dental and ENT Centre, Model Town, Sonipat, led by Dr. Bhupesh Mukhija (B.D.S., M.D.S., Endodontist) and Dr. Shikha Mukhija (B.D.S., M.D.S., Periodontist & Implantologist). This article is for general information and is not a substitute for a dental examination or professional advice." },
+    ],
+  },
+  {
+    slug: "bleeding-gums-causes-and-treatment",
+    title: "Bleeding Gums: Causes, Treatment and When to See a Dentist",
+    description: "Why do gums bleed while brushing? Learn the common causes, from gingivitis to periodontitis, home care, professional treatment and warning signs from a periodontist in Sonipat.",
+    metaTitle: "Bleeding Gums: Causes, Treatment & When to See a Dentist",
+    metaDescription: "Why do gums bleed while brushing? Learn the common causes, from gingivitis to periodontitis, home care, professional treatment and warning signs from a periodontist in Sonipat.",
+    date: "2026-12-08",
+    image: "/images/blog/bleeding-gums-causes-and-treatment.webp",
+    imageAlt: "Dentist examining a patient with bleeding gums",
+    html: `
+<p>Quick answer: Bleeding gums are most often caused by plaque build-up leading to gingivitis, the early stage of gum disease. Other causes include brushing too hard, new flossing, hormonal changes, some medicines and vitamin deficiencies. Early gingivitis is usually reversible with professional cleaning and good brushing and flossing. If bleeding continues for more than a week or two, or you notice swelling, bad breath or loose teeth, see a dentist.</p>
+<p>Many people notice a little blood in the sink and ignore it. But healthy gums shouldn’t bleed regularly. Bleeding is often the first sign of gum disease, which, if untreated, can lead to tooth loss.</p>
+<h2>Common causes of bleeding gums</h2>
+<table><thead><tr><th>Cause</th><th>What happens</th></tr></thead><tbody><tr><td>Gingivitis</td><td>Plaque irritates gums, causing redness, swelling and bleeding</td></tr><tr><td>Periodontitis</td><td>Advanced gum disease with bone loss and gum pockets</td></tr><tr><td>Brushing too hard</td><td>Hard bristles or aggressive brushing injure gums</td></tr><tr><td>Starting to floss</td><td>Gums may bleed briefly until they get healthier</td></tr><tr><td>Hormonal changes</td><td>Pregnancy and puberty can make gums more sensitive</td></tr><tr><td>Medicines</td><td>Some medicines affect bleeding; tell your dentist</td></tr><tr><td>Vitamin deficiency</td><td>Low vitamin C or K can contribute</td></tr></tbody></table>
+<h2>Gingivitis vs periodontitis</h2>
+<ul><li>Gingivitis: early stage, gums red and bleed; usually reversible.</li><li>Periodontitis: infection spreads below the gumline, damaging bone that supports teeth. Signs include receding gums, pockets, bad breath and loose teeth.</li></ul></ul>
+<h2>Home care for bleeding gums</h2>
+<ul><li>Brush twice daily with a soft-bristled brush.</li><li>Floss or use interdental brushes daily.</li><li>Use toothpaste and mouthwash your dentist recommends.</li><li>Avoid tobacco, a major risk factor for gum disease.</li><li>Eat a balanced diet.</li></ul></ul>
+<h2>Professional gum treatment</h2>
+<ul><li>Scaling and polishing to remove plaque and tartar. See teeth cleaning and read how often to get your teeth cleaned.</li><li>Deep cleaning (root planing) for gum pockets</li><li>Laser gum treatment in suitable cases</li><li>Gum surgery for advanced periodontitis</li></ul></ul>
+<p>See our gums treatment page.</p>
+<h2>When to see a dentist urgently</h2>
+<ul><li>Bleeding that doesn’t improve in 1–2 weeks of good care</li><li>Swollen, painful or pus-filled gums</li><li>Loose teeth or changes in your bite</li><li>Persistent bad breath</li><li>Bleeding along with unexplained bruising or other symptoms (also see your doctor)</li></ul></ul>
+<h2>Gum health and your overall health</h2>
+<p>Research has linked gum disease to conditions such as diabetes and heart disease. People with diabetes should be especially careful with gum care.</p>
+<h2>Gum disease and tooth replacement</h2>
+<p>Untreated gum disease is a leading cause of tooth loss and can affect implant success. Read implants vs bridges vs dentures.</p>
+<h2>Gum care at Mukhija Dental Clinic, Sonipat</h2>
+<p>Dr. Shikha Mukhija (B.D.S., M.D.S.) is a periodontist, a specialist in gums, offering scaling, deep cleaning, laser gum procedures and gum surgery with a gentle, patient-first approach. Learn about our technology.</p>
+<p>Bleeding gums? Book a gum check-up with our periodontist.</p>
+<p>Book an Appointment · Call 72067 22618 · Email info@mukhijadentalclinic.com</p>
+<p>Related reading: Teeth Cleaning &amp; Scaling · Implants vs Bridges vs Dentures</p>
+`,
+    faqs: [
+      { question: "Is it normal for gums to bleed when brushing?", answer: "Occasional bleeding can happen, but regular bleeding is usually a sign of gum inflammation." },
+      { question: "Can bleeding gums heal on their own?", answer: "Early gingivitis often improves with good brushing, flossing and professional cleaning." },
+      { question: "Should I stop brushing if my gums bleed?", answer: "No. Keep brushing gently with a soft brush and see a dentist." },
+      { question: "Is gum disease curable?", answer: "Gingivitis is usually reversible. Periodontitis can be controlled with treatment and maintenance." },
+      { question: "Who treats gum disease?", answer: "A periodontist is a dentist who specialises in gums. Reviewed by the dental team at Mukhija Dental and ENT Centre, Model Town, Sonipat, led by Dr. Bhupesh Mukhija (B.D.S., M.D.S., Endodontist) and Dr. Shikha Mukhija (B.D.S., M.D.S., Periodontist & Implantologist). This article is for general information and is not a substitute for a dental examination or professional advice." },
+    ],
+  },
+  {
+    slug: "braces-vs-clear-aligners",
+    title: "Braces vs Clear Aligners: How to Choose the Right Teeth Straightening Option",
+    description: "Metal braces, ceramic braces or invisible aligners? Compare appearance, comfort, effectiveness, treatment time, care and suitability for teens and adults in Sonipat.",
+    metaTitle: "Braces vs Clear Aligners: Which Is Right for You?",
+    metaDescription: "Metal braces, ceramic braces or invisible aligners? Compare appearance, comfort, effectiveness, treatment time, care and suitability for teens and adults in Sonipat.",
+    date: "2026-12-12",
+    image: "/images/blog/braces-vs-clear-aligners.webp",
+    imageAlt: "Clear aligner and metal braces compared side by side",
+    html: `
+<p>Quick answer: Traditional braces use brackets and wires fixed to the teeth and can treat a wide range of problems, including complex cases. Clear aligners are removable, nearly invisible plastic trays changed in a series, popular with adults and teens who want a discreet option. Aligners need discipline, since they must be worn most of the day. The right choice depends on your bite problem, lifestyle and your dentist’s assessment.</p>
+<p>Straight teeth aren’t only about looks. They’re easier to clean and can improve your bite. Today there are more choices than ever. Here’s how they compare.</p>
+<h2>Types of orthodontic treatment</h2>
+<ul><li>Metal braces: stainless steel brackets and wires; strong and effective.</li><li>Ceramic braces: tooth-coloured brackets that are less noticeable.</li><li>Clear aligners / invisible braces: custom transparent trays that gradually move teeth.</li></ul></ul>
+<h2>Braces vs aligners comparison</h2>
+<table><thead><tr><th>Factor</th><th>Braces</th><th>Clear aligners</th></tr></thead><tbody><tr><td>Appearance</td><td>Visible (ceramic less so)</td><td>Nearly invisible</td></tr><tr><td>Removable</td><td>No</td><td>Yes</td></tr><tr><td>Eating</td><td>Avoid hard and sticky foods</td><td>Remove trays to eat</td></tr><tr><td>Cleaning</td><td>Takes more effort</td><td>Brush normally; clean trays</td></tr><tr><td>Complex cases</td><td>Very effective</td><td>Suitable for many, not all</td></tr><tr><td>Discipline needed</td><td>Less (fixed)</td><td>High (wear most of the day)</td></tr><tr><td>Check-up visits</td><td>Regular adjustments</td><td>Regular reviews</td></tr></tbody></table>
+<h2>Who should choose braces?</h2>
+<ul><li>Children and teens with complex bite issues</li><li>Severe crowding or rotations</li><li>Patients who may not wear aligners consistently</li></ul></ul>
+<h2>Who should choose clear aligners?</h2>
+<ul><li>Adults and older teens wanting a discreet option</li><li>Mild to moderate crowding or spacing</li><li>Patients who can wear trays as instructed</li></ul></ul>
+<h2>Does age matter?</h2>
+<p>Orthodontic treatment can work at almost any age if teeth and gums are healthy. Early check-ups for children can catch problems early; read your child’s first dental visit.</p>
+<h2>Life with braces or aligners</h2>
+<ul><li>Brush after meals and floss daily.</li><li>Get professional cleanings regularly; see how often to get teeth cleaned.</li><li>Wear retainers after treatment to keep teeth in place.</li></ul></ul>
+<h2>Gap closure and smile makeovers</h2>
+<p>Small gaps or minor issues can sometimes be improved with bonding or veneers instead of orthodontics. See cosmetic dentistry and try our virtual smile makeover.</p>
+<h2>Orthodontics at Mukhija Dental Clinic, Sonipat</h2>
+<p>We offer braces, clear aligners and invisible braces, planned with digital records, for children, teens and adults in Model Town, Sonipat. See our orthodontics treatment page and patient gallery.</p>
+<p>Thinking about straighter teeth? Book an orthodontic consultation.</p>
+<p>Book an Appointment · Call 72067 22618 · Email info@mukhijadentalclinic.com</p>
+<p>Related reading: Child’s First Dental Visit · Teeth Cleaning &amp; Scaling</p>
+`,
+    faqs: [
+      { question: "Are clear aligners as effective as braces?", answer: "For many mild to moderate cases, yes. Complex cases may be better treated with braces." },
+      { question: "How long does orthodontic treatment take?", answer: "It varies by case, often from several months to a couple of years." },
+      { question: "Do braces hurt?", answer: "You may feel soreness for a few days after adjustments; it usually settles quickly." },
+      { question: "Can adults get braces or aligners?", answer: "Yes. Healthy adults can benefit from orthodontic treatment." },
+      { question: "Do I need a retainer after treatment?", answer: "Yes. Retainers help keep teeth in their new position. Reviewed by the dental team at Mukhija Dental and ENT Centre, Model Town, Sonipat, led by Dr. Bhupesh Mukhija (B.D.S., M.D.S., Endodontist) and Dr. Shikha Mukhija (B.D.S., M.D.S., Periodontist & Implantologist). This article is for general information and is not a substitute for a dental examination or professional advice." },
+    ],
+  },
+  {
+    slug: "dental-implant-cost-sonipat",
+    title: "Dental Implant Cost in Sonipat: What Affects the Price?",
+    description: "What decides dental implant cost? Learn how implant brand, number of teeth, bone grafting, crown type and implant technique affect price, and how to compare quotes in Sonipat.",
+    metaTitle: "Dental Implant Cost in Sonipat: What Affects the Price?",
+    metaDescription: "What decides dental implant cost? Learn how implant brand, number of teeth, bone grafting, crown type and implant technique affect price, and how to compare quotes in Sonipat.",
+    date: "2026-12-15",
+    image: "/images/blog/dental-implant-cost-sonipat.webp",
+    imageAlt: "Dentist explaining dental implant components and cost factors to a patient",
+    html: `
+<p>Quick answer: Dental implant cost depends on the number of implants, the implant system and brand, whether you need bone grafting or a sinus lift, the type of crown or prosthesis, the treatment technique (two-stage or immediate function), diagnostic imaging and the specialist’s experience. A full assessment with X-rays and an OPG is needed before an accurate quote can be given.</p>
+<p>Patients often ask “how much does an implant cost?” The honest answer is that it depends on your mouth. Two patients replacing one tooth can need very different treatment. Here’s what affects the price, so you can understand and compare quotes.</p>
+<h2>7 factors that affect implant cost</h2>
+<h3>1. Number of implants</h3>
+<p>A single tooth, several teeth or a full arch all need different treatment plans.</p>
+<h3>2. Implant system and brand</h3>
+<p>Implants differ in design, materials, research and warranty. Ask which system is being used.</p>
+<h3>3. Bone condition</h3>
+<p>If the jawbone has shrunk, bone grafting or a sinus lift may be needed before or during implant placement.</p>
+<h3>4. Type of crown or prosthesis</h3>
+<p>Options include porcelain-fused-to-metal, zirconia and full-ceramic crowns, or implant-supported dentures and bridges.</p>
+<h3>5. Implant technique</h3>
+<p>Two-stage implants allow healing before the crown; immediate function implants may allow faster teeth in suitable cases.</p>
+<h3>6. Diagnostics and planning</h3>
+<p>Digital X-rays, OPG and other imaging help plan safe, precise placement.</p>
+<h3>7. Gum health</h3>
+<p>Untreated gum disease must be treated first. Read bleeding gums.</p>
+<h2>What a complete implant quote should include</h2>
+<table><thead><tr><th>Item</th><th>Ask whether included</th></tr></thead><tbody><tr><td>Consultation and imaging</td><td>Yes / No</td></tr><tr><td>Implant fixture</td><td>Brand and type</td></tr><tr><td>Abutment</td><td>Included?</td></tr><tr><td>Crown</td><td>Material</td></tr><tr><td>Bone grafting</td><td>If needed</td></tr><tr><td>Follow-up visits</td><td>Included?</td></tr></tbody></table>
+<h2>Is a cheaper implant a better deal?</h2>
+<p>Not always. Quality of planning, materials and the clinician’s experience affect long-term success. Compare full treatment plans, not just a headline price.</p>
+<h2>Implants vs other options</h2>
+<p>Implants may cost more upfront than a bridge or denture, but they don’t affect neighbouring teeth and help preserve bone. Compare in implants vs bridges vs dentures.</p>
+<h2>Making implants last</h2>
+<ul><li>Brush and floss carefully around implants</li><li>Get regular cleanings; see teeth cleaning frequency</li><li>Avoid tobacco</li><li>Attend review appointments</li></ul></ul>
+<h2>Dental implants at Mukhija Dental Clinic, Sonipat</h2>
+<p>Dr. Shikha Mukhija (B.D.S., M.D.S.), periodontist and implantologist, plans implant treatment with digital X-rays and OPG, offering two-stage and immediate function implants and implant-supported dentures. You’ll receive a clear treatment plan before you begin. See dental implants and our accreditation.</p>
+<p>Want an accurate implant quote? Book a consultation and assessment.</p>
+<p>Book an Appointment · Call 72067 22618 · Email info@mukhijadentalclinic.com</p>
+<p>Related reading: Implants vs Bridges vs Dentures · Bleeding Gums</p>
+`,
+    faqs: [
+      { question: "How much does a dental implant cost in Sonipat?", answer: "It depends on your treatment needs. An examination and X-rays are needed for an accurate quote." },
+      { question: "Why do implant prices vary so much?", answer: "Differences in brand, bone grafting, crown type, technique and expertise." },
+      { question: "Is bone grafting always needed?", answer: "No. It depends on the amount of bone available." },
+      { question: "Are immediate implants more expensive?", answer: "Pricing depends on the overall plan; suitability is decided after assessment." },
+      { question: "Do implants last a lifetime?", answer: "With good care, implants can last many years; the crown may need replacement over time. Reviewed by the dental team at Mukhija Dental and ENT Centre, Model Town, Sonipat, led by Dr. Bhupesh Mukhija (B.D.S., M.D.S., Endodontist) and Dr. Shikha Mukhija (B.D.S., M.D.S., Periodontist & Implantologist). This article is for general information and is not a substitute for a dental examination or professional advice." },
+    ],
+  },];
 
 export function getBlogBySlug(slug: string): BlogPost | undefined {
   return blogPosts.find((post) => post.slug === slug);

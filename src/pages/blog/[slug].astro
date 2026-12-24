@@ -19,8 +19,8 @@ const { post } = Astro.props;
 const { html, faqs, title, metaTitle, metaDescription, date, image } = post;
 const imageAlt = post.imageAlt ?? title;
 const dateLabel = formatBlogDate(date);
-const canonical = new URL(`/blog/${post.slug}/`, Astro.site ?? "https://mukhijadentalclinic.com").href;
-const postImage = new URL(getAsset(image).src, Astro.site ?? "https://mukhijadentalclinic.com").href;
+const canonical = new URL(`/blog/${post.slug}/`, Astro.site ?? "https://www.mukhijadentalclinic.com").href;
+const postImage = new URL(getAsset(image).src, Astro.site ?? "https://www.mukhijadentalclinic.com").href;
 const cluster = BLOG_CLUSTERS[post.slug];
 ---
 
@@ -76,7 +76,7 @@ const cluster = BLOG_CLUSTERS[post.slug];
   "publisher": {
     "@type": "Organization",
     "name": "Mukhija Dental and ENT centre",
-    "url": "https://mukhijadentalclinic.com",
+    "url": "https://www.mukhijadentalclinic.com",
   },
   "author": {
     "@type": "Organization",

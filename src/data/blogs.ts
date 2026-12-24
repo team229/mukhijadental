@@ -1116,11 +1116,11 @@ export const blogPosts: BlogPost[] = [
     date: "2026-09-06",
     image: "/images/clinic/treatment/doctor-desk.jpeg",
     html: `
-<p>One of the first questions patients ask when they visit a <a href="">dentist in Sonipat</a> is, <strong>"How much will it cost?"</strong></p>
+<p>One of the first questions patients ask when they visit a <a href="/contact-us/">dentist in Sonipat</a> is, <strong>"How much will it cost?"</strong></p>
 
-<p>It is a completely reasonable question. At <a href="">Mukhija Dental Clinic</a> in Model Town, Sonepat, patients can have their dental condition examined and discuss the recommended treatment before proceeding.</p>
+<p>It is a completely reasonable question. At <a href="/">Mukhija Dental Clinic</a> in Model Town, Sonepat, patients can have their dental condition examined and discuss the recommended treatment before proceeding.</p>
 
-<p>Whether you are searching for <a href="services/root-canal/">Root Canal Cost Sonipat</a>, <a href="services/dental-implants/">dental implant cost in India</a>, <strong>Braces Cost Sonipat</strong>, <strong>Teeth Cleaning Cost Sonipat</strong>, <strong>Tooth Extraction Cost Sonipat</strong> or the <strong>crown and bridge price near me</strong>, the difficulty is that there is rarely one fixed price that applies to every patient.</p>
+<p>Whether you are searching for <a href="/services/root-canal/">Root Canal Cost Sonipat</a>, <a href="/services/dental-implants/">dental implant cost in India</a>, <strong>Braces Cost Sonipat</strong>, <strong>Teeth Cleaning Cost Sonipat</strong>, <strong>Tooth Extraction Cost Sonipat</strong> or the <strong>crown and bridge price near me</strong>, the difficulty is that there is rarely one fixed price that applies to every patient.</p>
 
 <p>Dental treatment is personalised. The final cost depends on the condition of the tooth or gums, the complexity of the procedure, materials used, diagnostic requirements and the type of restoration required.</p>
 
@@ -1177,7 +1177,7 @@ export const blogPosts: BlogPost[] = [
 <p>If cost is a concern, ask the clinic for a complete treatment plan rather than comparing individual advertised prices.</p>
 
 <h2>Braces Cost in Sonipat</h2>
-<p>Orthodontic treatment is another area where costs can vary considerably. Patients looking for <a href="https://mukhijadentalclinic.com/services/orthodontics-treatment/">Braces Treatment Sonipat</a>, <strong>Braces Cost Sonipat</strong>, <strong>Orthodontist Sonipat</strong>, <strong>Invisalign Sonipat</strong> or <strong>Teeth Aligners Sonipat</strong> should first understand that the treatment method depends on the alignment and bite problem.</p>
+<p>Orthodontic treatment is another area where costs can vary considerably. Patients looking for <a href="https://www.mukhijadentalclinic.com/services/orthodontics-treatment/">Braces Treatment Sonipat</a>, <strong>Braces Cost Sonipat</strong>, <strong>Orthodontist Sonipat</strong>, <strong>Invisalign Sonipat</strong> or <strong>Teeth Aligners Sonipat</strong> should first understand that the treatment method depends on the alignment and bite problem.</p>
 <p>Factors affecting cost may include:</p>
 <ul>
 <li>Type of braces</li>
@@ -1193,7 +1193,7 @@ export const blogPosts: BlogPost[] = [
 <p>There is no universal answer. Braces may be suitable for many types of alignment and bite problems. Clear aligners may be appropriate for selected cases where the patient's dental condition and treatment goals allow them to be used effectively. A consultation with an <strong>Orthodontist in Sonipat</strong> can help determine which option is appropriate.</p>
 
 <h2>Tooth Cap and Zirconia Crown Cost</h2>
-<p>A severely damaged tooth may sometimes need a crown, often referred to casually as a "tooth cap." Patients searching for <a href="services/crowns-bridges/">Tooth Cap Sonipat</a> or <strong>Zirconia Crown</strong> should know that crowns are available in different materials and designs.</p>
+<p>A severely damaged tooth may sometimes need a crown, often referred to casually as a "tooth cap." Patients searching for <a href="/services/crowns-bridges/">Tooth Cap Sonipat</a> or <strong>Zirconia Crown</strong> should know that crowns are available in different materials and designs.</p>
 <p>Zirconia is one material used for dental crowns. The appropriate crown depends on factors such as:</p>
 <ul>
 <li>Tooth location</li>
@@ -1219,16 +1219,16 @@ export const blogPosts: BlogPost[] = [
 <p>An examination is important before deciding whether a bridge, implant or another treatment option is appropriate.</p>
 
 <h2>Teeth Cleaning Cost in Sonipat</h2>
-<p>Professional teeth cleaning is among the most common dental procedures. People searching for <a href="https://mukhijadentalclinic.com/services/teeth-cleaning/">Teeth Cleaning Sonipat</a>, <strong>Teeth Cleaning Cost Sonipat</strong> or <strong>Scaling and Polishing</strong> are often concerned about plaque, tartar, stains or bleeding gums.</p>
+<p>Professional teeth cleaning is among the most common dental procedures. People searching for <a href="https://www.mukhijadentalclinic.com/services/teeth-cleaning/">Teeth Cleaning Sonipat</a>, <strong>Teeth Cleaning Cost Sonipat</strong> or <strong>Scaling and Polishing</strong> are often concerned about plaque, tartar, stains or bleeding gums.</p>
 <p>Professional cleaning can remove deposits that cannot always be removed effectively with normal brushing. A cleaning appointment may involve scaling to remove deposits and polishing to help remove certain surface stains.</p>
 <p>The cost can vary according to the amount of buildup and the treatment required. Importantly, teeth cleaning is not only a cosmetic procedure. If gums are bleeding regularly, a dental examination can help determine whether gum inflammation or another condition is contributing to the problem.</p>
 
 <h2>Gum Treatment Cost and Bleeding Gums</h2>
-<p>Bleeding gums deserve attention. If your gums bleed when brushing or eating, do not simply assume that it is normal. People searching for <a href="https://mukhijadentalclinic.com/services/crowns-bridges/">gum treatment Sonipat</a>, <strong>gum treatment clinic near me</strong>, <strong>bleeding gums doctor near me</strong>, <strong>gum bleeding treatment cost</strong> or <strong>gum specialist Sonipat</strong> may need a professional examination to identify the cause.</p>
+<p>Bleeding gums deserve attention. If your gums bleed when brushing or eating, do not simply assume that it is normal. People searching for <a href="https://www.mukhijadentalclinic.com/services/crowns-bridges/">gum treatment Sonipat</a>, <strong>gum treatment clinic near me</strong>, <strong>bleeding gums doctor near me</strong>, <strong>gum bleeding treatment cost</strong> or <strong>gum specialist Sonipat</strong> may need a professional examination to identify the cause.</p>
 <p>Depending on the condition, treatment may involve professional cleaning, improved oral hygiene or more advanced periodontal treatment. The cost depends on the diagnosis and extent of gum involvement.</p>
 
 <h2>Tooth Extraction Cost in Sonipat</h2>
-<p>Tooth extraction is considered when a tooth cannot be predictably restored or when removal is recommended for another clinical reason. Patients search for <a href="https://mukhijadentalclinic.com/services/maxillofacial-surgery/">Tooth Extraction Sonipat</a> and <strong><a href="/services/maxillofacial-surgery/">Tooth Extraction Cost Sonipat</a></strong>, but the price can vary according to the type of extraction.</p>
+<p>Tooth extraction is considered when a tooth cannot be predictably restored or when removal is recommended for another clinical reason. Patients search for <a href="https://www.mukhijadentalclinic.com/services/maxillofacial-surgery/">Tooth Extraction Sonipat</a> and <strong><a href="/services/maxillofacial-surgery/">Tooth Extraction Cost Sonipat</a></strong>, but the price can vary according to the type of extraction.</p>
 <p>A straightforward extraction is different from the removal of a surgically complicated or impacted tooth. Before extraction, the dentist may use an X-ray to assess the tooth's position and surrounding structures.</p>
 
 <h2>Wisdom Tooth Removal</h2>

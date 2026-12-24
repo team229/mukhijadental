@@ -2,7 +2,7 @@ export const siteConfig = {
   name: "Mukhija Dental and ENT centre",
   shortName: "Mukhija Dental Clinic",
   tagline: "Best Dental Clinic in Sonipat",
-  url: "https://mukhijadentalclinic.com",
+  url: "https://www.mukhijadentalclinic.com",
   phone: "+91-7206722618",
   phoneAlt: "+91-7206722618",
   email: "info@mukhijadentalclinic.com",
